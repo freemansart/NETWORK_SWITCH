@@ -1,0 +1,7 @@
+.build/
+.swift-home/
+.swiftpm/
+dist/
+*.dmg
+*.zip
+.DS_Store
